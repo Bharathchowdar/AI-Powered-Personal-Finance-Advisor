@@ -1,0 +1,83 @@
+date,type,category,amount,description
+2026-07-01,income,Salary,62000,Monthly software engineer salary
+2026-07-02,expense,Rent,16000,Apartment monthly rent
+2026-07-03,expense,Utilities,2450,Electricity and broadband bill
+2026-07-05,expense,Food,2800,Monthly groceries at FreshMart
+2026-07-07,expense,Transportation,1850,Metro pass and fuel
+2026-07-10,expense,Subscriptions,799,Cloud storage and streaming bundle
+2026-07-12,income,Freelancing,8500,Weekend UI audit project
+2026-07-14,expense,Food,1450,Dinner with friends
+2026-07-17,expense,Shopping,3600,Office headphones purchase
+2026-07-20,expense,Entertainment,1200,Movie tickets and snacks
+2026-07-22,expense,Healthcare,950,Pharmacy and checkup
+2026-07-26,expense,Education,1500,Online Python course renewal
+2026-07-28,expense,Food,1650,Weekly vegetable and dairy run
+2026-07-30,expense,Other,800,Home supplies and stationery
+2026-08-01,income,Salary,62000,Monthly software engineer salary
+2026-08-02,expense,Rent,16000,Apartment monthly rent
+2026-08-04,expense,Utilities,2680,Electricity water and internet
+2026-08-06,expense,Food,3100,Monthly pantry groceries
+2026-08-08,expense,Transportation,2100,Fuel and cab rides
+2026-08-10,expense,Subscriptions,799,Cloud storage and streaming bundle
+2026-08-13,income,Investments,2400,Dividend payout (fictional)
+2026-08-15,expense,Shopping,5400,Festival clothing shopping
+2026-08-18,expense,Food,1920,Weekend restaurant outing
+2026-08-21,expense,Entertainment,1650,Concert ticket
+2026-08-24,expense,Healthcare,1200,Dental consultation
+2026-08-27,expense,Food,1480,Fresh groceries restock
+2026-08-29,expense,Education,2200,Technical certification mock tests
+2026-08-30,expense,Other,1100,Gift for family birthday
+2026-09-01,income,Salary,62000,Monthly software engineer salary
+2026-09-02,expense,Rent,16000,Apartment monthly rent
+2026-09-04,expense,Utilities,2320,Electricity and internet bill
+2026-09-06,expense,Food,2650,Groceries and staples
+2026-09-09,expense,Transportation,1950,Commute pass and auto fares
+2026-09-10,expense,Subscriptions,1049,Streaming music and cloud plans
+2026-09-13,expense,Food,1350,Cafe lunch and snacks
+2026-09-16,income,Freelancing,11000,Dashboard prototype freelance work
+2026-09-19,expense,Shopping,2900,Running shoes
+2026-09-21,expense,Entertainment,980,Weekend cinema
+2026-09-24,expense,Healthcare,750,Routine vitamins and medicines
+2026-09-27,expense,Education,1800,Data analytics reference books
+2026-09-29,expense,Food,1550,End of month groceries
+2026-10-01,income,Salary,64000,Monthly software engineer salary
+2026-10-02,expense,Rent,16000,Apartment monthly rent
+2026-10-03,expense,Utilities,2890,AC electricity and broadband
+2026-10-05,expense,Food,3200,Supermarket groceries
+2026-10-08,expense,Transportation,2450,Fuel and airport cab
+2026-10-10,expense,Subscriptions,1049,Streaming music and cloud plans
+2026-10-14,expense,Shopping,8200,Festive season electronics and gifts
+2026-10-16,income,Business,9500,Digital template store sales
+2026-10-18,expense,Food,2150,Family dinner celebration
+2026-10-20,expense,Entertainment,2400,Short weekend getaway tickets
+2026-10-23,expense,Healthcare,1600,Eye checkup and lenses
+2026-10-26,expense,Food,1850,Mid-month produce restock
+2026-10-29,expense,Other,1750,Festival home decorations
+2026-11-01,income,Salary,64000,Monthly software engineer salary
+2026-11-02,expense,Rent,16000,Apartment monthly rent
+2026-11-04,expense,Utilities,2410,Electricity and fiber broadband
+2026-11-06,expense,Food,2750,Monthly grocery basket
+2026-11-09,expense,Transportation,1800,Metro card and local commute
+2026-11-10,expense,Subscriptions,1049,Streaming music and cloud plans
+2026-11-12,income,Freelancing,7500,SQL reporting consultation
+2026-11-15,expense,Food,1600,Weekend dining out
+2026-11-18,expense,Shopping,3100,Winter jacket
+2026-11-21,expense,Entertainment,1150,Sports match tickets
+2026-11-23,expense,Education,3000,Cloud computing workshop fee
+2026-11-25,expense,Healthcare,650,Medical supplies
+2026-11-28,expense,Food,1400,Vegetables and household food
+2026-11-29,expense,Other,900,Laundry and courier charges
+2026-12-01,income,Salary,64000,Monthly software engineer salary
+2026-12-02,expense,Rent,16000,Apartment monthly rent
+2026-12-03,expense,Utilities,2550,Electricity and broadband bill
+2026-12-05,expense,Food,2900,Monthly supermarket groceries
+2026-12-07,expense,Transportation,2200,Fuel and weekend cab trips
+2026-12-09,expense,Subscriptions,1299,Streaming cloud and productivity apps
+2026-12-10,income,Other,3500,Annual employee wellness reimbursement
+2026-12-12,expense,Food,1950,Team lunch and weekend dining
+2026-12-14,expense,Shopping,6800,Winter clothing and accessories
+2026-12-16,expense,Entertainment,1800,Holiday movie and dining event
+2026-12-18,expense,Food,1650,Fresh groceries and bakery
+2026-12-20,expense,Healthcare,1100,Annual health checkup package
+2026-12-21,expense,Education,1450,Annual coding platform subscription
+2026-12-22,expense,Other,1250,Year-end gifts and charity
